@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Washi Days – a Japanese tear-off calendar you can feel and hear</title>
+<meta name="description" content="Washi Days is a Japanese tear-off day calendar for iPhone and iPad. Turn the page, hear the paper, and learn a little of Japan every day.">
+<meta name="theme-color" content="#F3EEE3">
+<link rel="icon" type="image/png" href="assets/icon-180.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Washi Days – a Japanese tear-off calendar you can feel and hear">
+<meta property="og:description" content="Washi Days is a Japanese tear-off day calendar for iPhone and iPad. Turn the page, hear the paper, and learn a little of Japan every day.">
+<meta property="og:image" content="https://taipham1803.github.io/washidays-releases/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.className+=' js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap"><nav class="nav" aria-label="Main"><a class="brand" href="index.html"><img src="assets/icon-180.png" alt="" width="36" height="36">Washi Days</a>
+<ul><li><a href="index.html#pad-title">Try it</a></li><li><a href="index.html#pricing">Pricing</a></li><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy</a></li></ul></nav></div>
+<main id="main">
+<header class="hero"><div class="wrap">
+<span class="vert hero-vert" aria-hidden="true">日々是好日</span>
+<div class="grid">
+<div>
+<img class="hero-icon" src="assets/icon-512.png" alt="Washi Days app icon: a red hanko seal" width="96" height="96" fetchpriority="high">
+<h1>Washi Days<small>和紙の日々</small></h1>
+<p class="tag">A Japanese tear-off calendar you can feel and hear. One sheet of washi paper for every day.</p>
+<div class="badges">
+<!-- TODO: replace # app-store with https://apps.apple.com/app/id<APP_ID> -->
+<a class="appstore" href="#app-store" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.100 1.700 2.400 2.900 2.300 1.200 0 1.600-.7 3-.7s1.800.7 3 .7c1.300 0 2.100-1.100 2.800-2.300.9-1.300 1.200-2.500 1.300-2.600-.1 0-2.500-1-2.500-3.800zM14.200 5.800c.6-.8 1.100-1.800.9-2.900-.9 0-2 .6-2.700 1.400-.6.700-1.100 1.800-1 2.800 1 .1 2.100-.5 2.800-1.300z"/></svg><div><span>Download on the</span><strong>App Store</strong></div></a>
+<span class="platforms">iPhone and iPad · English, 日本語, Tiếng Việt</span>
+</div>
+</div>
+<div class="hero-stage">
+<div class="phone"><div class="screen">
+<video autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" aria-label="Washi Days: turning the page of the tear-off calendar">
+<source src="assets/hero.mp4" type="video/mp4">
+</video>
+</div></div>
+</div>
+</div></div></header>
+
+<div class="divider" aria-hidden="true"></div>
+
+<section aria-labelledby="pad-title"><div class="wrap">
+<div class="head reveal"><span class="vert" aria-hidden="true">頁をめくる</span><div><p class="eyebrow">Turn the page</p><h2 id="pad-title">Tear off today. Meet tomorrow.</h2></div></div>
+<div class="pad-wrap">
+<div class="reveal"><p class="lead">In Washi Days every day is its own sheet of paper. Swipe up and it turns, with a soft rustle and a little tap you can feel. The next day shows faintly through the thin paper, just like the real thing.</p>
+<p class="lead" style="margin-top:1em">Try it here: these sheets start from today, wherever you are.</p>
+<div class="pad-controls" style="justify-content:flex-start"><button class="btn primary" id="turn-btn" type="button">Turn the page</button><button class="btn toggle" id="sound-btn" type="button" aria-pressed="false">Sound: off</button></div></div>
+<div class="reveal"><div class="pad-stage"><div class="pad" id="pad" role="button" tabindex="0" aria-label="Tear-off calendar demo. Click, swipe up, or press Enter to turn the page."></div></div>
+<p class="hint">Click or swipe up on the pad. <span id="pad-live" class="sr" aria-live="polite" style="position:absolute;left:-999px"></span></p></div>
+</div></div></section>
+
+<div class="divider asa" aria-hidden="true"></div>
+
+<section class="alt" aria-labelledby="learn-title"><div class="wrap">
+<div class="head reveal"><span class="vert" aria-hidden="true">知る楽しみ</span><div><p class="eyebrow">A little of Japan, daily</p><h2 id="learn-title">Learn a little of Japan every day</h2>
+<p class="lead" style="margin-top:.6rem">Every stamp on the sheet is tappable and explained in plain words, in English, Japanese or Vietnamese.</p></div></div>
+<div class="cards">
+<article class="card reveal"><span class="hanko" aria-hidden="true">大安</span><h3>Rokuyō · 六曜</h3><p>A six-day rhythm the Japanese calendar has used for centuries: some days lucky for weddings, some better for a quiet evening in. Look at it before you plan a big day.</p><p class="ex">先勝 · 友引 · 先負 · 仏滅 · 大安 · 赤口</p></article>
+<article class="card reveal"><span class="hanko ai" aria-hidden="true">候</span><h3>72 microseasons · 七十二候</h3><p>The year is cut into 72 tiny seasons of about five days each. “First cherry blossoms”, “thunder falls silent”: nature’s news, one small line at a time.</p><p class="ex">桜始開 · First cherry blossoms</p></article>
+<article class="card reveal"><span class="hanko gold" aria-hidden="true">月</span><h3>Moon names · 月の名</h3><p>A drawing of tonight’s moon and the old name Japan gave it, from the thin crescent to the “sleeping-wait moon” that rises late.</p><p class="ex">寝待月 · Nemachi-zuki</p></article>
+<article class="card reveal"><span class="hanko round" aria-hidden="true">旧</span><h3>Lunar date · 旧暦</h3><p>The old calendar date beside today’s, plus the day’s sexagenary sign and the Reiwa year. Old and new, on one sheet.</p><p class="ex">旧暦 2/20 · 丁未</p></article>
+</div></div></section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<section aria-labelledby="ed-title"><div class="wrap">
+<div class="head reveal"><span class="vert" aria-hidden="true">紙の色</span><div><p class="eyebrow">Paper editions</p><h2 id="ed-title">Eight kinds of paper</h2>
+<p class="lead" style="margin-top:.6rem">Washi and Sumi are free. Pro adds six more, with gentle seasonal patterns, plus layouts such as vertical Japanese writing.</p></div></div>
+<ul class="editions" style="list-style:none;padding:0"><li class="ed reveal" style="background-color:#F3EEE3;color:#1E1C1A"><div class="tt"><span class="nm">Washi<small>和紙</small></span></div><b style="color:#1E1C1A">1</b><div style="display:flex;align-items:center;gap:8px;width:100%;justify-content:space-between"><i style="background:#C8372D"></i><span class=free-tag>FREE</span></div></li><li class="ed reveal" style="background-color:#1D1B19;color:#EDE6D8"><div class="tt"><span class="nm">Sumi<small>墨</small></span></div><b style="color:#EDE6D8">2</b><div style="display:flex;align-items:center;gap:8px;width:100%;justify-content:space-between"><i style="background:#E0533F"></i><span class=free-tag>FREE</span></div></li><li class="ed reveal" style="background-color:#F7E6E4;color:#3B2A2C"><div class="tt"><span class="nm">Sakura<small>桜</small></span></div><b style="color:#3B2A2C">3</b><div style="display:flex;align-items:center;gap:8px;width:100%;justify-content:space-between"><i style="background:#C94A5E"></i><span class=free-tag>PRO</span></div></li><li class="ed reveal" style="background-color:#E4E6CF;color:#24301A"><div class="tt"><span class="nm">Matcha<small>抹茶</small></span></div><b style="color:#24301A">4</b><div style="display:flex;align-items:center;gap:8px;width:100%;justify-content:space-between"><i style="background:#B8412E"></i><span class=free-tag>PRO</span></div></li><li class="ed reveal" style="background-color:#1F3150;color:#EEF0F2"><div class="tt"><span class="nm">Indigo<small>藍</small></span></div><b style="color:#EEF0F2">5</b><div style="display:flex;align-items:center;gap:8px;width:100%;justify-content:space-between"><i style="background:#F08A5D"></i><span class=free-tag>PRO</span></div></li><li class="ed reveal" style="background-color:#F2E2CC;color:#3A2418"><div class="tt"><span class="nm">Momiji<small>紅葉</small></span></div><b style="color:#3A2418">6</b><div style="display:flex;align-items:center;gap:8px;width:100%;justify-content:space-between"><i style="background:#C2421B"></i><span class=free-tag>PRO</span></div></li><li class="ed reveal" style="background-color:#F4F6F8;color:#1F2A36"><div class="tt"><span class="nm">Snow<small>雪</small></span></div><b style="color:#1F2A36">7</b><div style="display:flex;align-items:center;gap:8px;width:100%;justify-content:space-between"><i style="background:#C23B3B"></i><span class=free-tag>PRO</span></div></li><li class="ed reveal" style="background-color:#5A4224;color:#F5E7C8"><div class="tt"><span class="nm">Gold<small>金茶</small></span></div><b style="color:#F5E7C8">8</b><div style="display:flex;align-items:center;gap:8px;width:100%;justify-content:space-between"><i style="background:#F0B44C"></i><span class=free-tag>PRO</span></div></li></ul>
+</div></section>
+
+<div class="divider asa" aria-hidden="true"></div>
+
+<section class="alt" aria-labelledby="dev-title"><div class="wrap">
+<div class="head reveal"><span class="vert" aria-hidden="true">手の中で</span><div><p class="eyebrow">iPhone · iPad · Widgets</p><h2 id="dev-title">On your phone, your tablet, your lock screen</h2>
+<p class="lead" style="margin-top:.6rem">On iPad the big sheet sits beside a side panel in landscape, a real iPad layout and not a stretched phone screen. Widgets put today’s sheet or the moon on your home and lock screens.</p></div></div>
+<div class="shots reveal">
+<figure class="shot iphone"><img src="assets/shot-iphone-1.png" alt="Washi Days on iPhone showing today’s sheet" width="900" height="1950" loading="lazy"><figcaption>iPhone</figcaption></figure>
+<figure class="shot ipad"><img src="assets/shot-ipad-1.png" alt="Washi Days on iPad in landscape with the day sheet and side panel" width="1600" height="1200" loading="lazy"><figcaption>iPad</figcaption></figure>
+</div>
+<div class="widgets reveal"><span class="chip">Today sheet</span><span class="chip">Moon (home and lock screen)</span><span class="chip">Lock-screen rectangular and inline</span><span class="chip">Pro: medium with to-dos, large month, 365 wallpaper</span></div>
+</div></section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<section id="pricing" aria-labelledby="price-title"><div class="wrap">
+<div class="head reveal"><span class="vert" aria-hidden="true">価格</span><div><p class="eyebrow">Free and Pro</p><h2 id="price-title">Free to use. Pro if you want more.</h2>
+<p class="lead" style="margin-top:.6rem">The daily sheet is free, with ads. Pro removes the ads and unlocks the rest. Less than a coffee a year.</p></div></div>
+<div class="plans reveal">
+<div class="plan best"><span class="badge">One-time</span><h3>Lifetime</h3><p class="price">$9.99</p><p>Pay once, keep Pro forever.</p></div>
+<div class="plan"><h3>Yearly</h3><p class="price">$4.99 <small>/ year</small></p><p>Starts with a 3-day free trial.</p></div>
+<div class="plan"><h3>Monthly</h3><p class="price">$1.99 <small>/ month</small></p><p>Cancel any time in your Apple ID settings.</p></div>
+</div>
+<div class="tbl-wrap reveal"><table><caption class="sr" style="position:absolute;left:-999px">Free versus Pro</caption><thead><tr><th scope="col">What you get</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead><tbody><tr><td>Big daily sheet, tap any stamp to learn what it means</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr><tr><td>Lunar date, rokuyō, moon name and phase, sunrise and sunset</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr><tr><td>72 microseasons and 24 solar terms, Japanese holidays</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr><tr><td>Paper sound and haptics, thin-paper see-through</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr><tr><td>Calendar events (read only) and to-dos</td><td>3 to-dos a day</td><td>Unlimited</td></tr><tr><td>Paper editions</td><td>2 (Washi, Sumi)</td><td>All 8</td></tr><tr><td>App icons</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr><tr><td>Small Today and Moon widgets, lock-screen widgets</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr><tr><td>Medium and large widgets, 365 lock-screen wallpaper</td><td><span class="n">–</span></td><td><span class="y">✓</span></td></tr><tr><td>Layouts: Oversize, Vertical (tategaki), Gradient</td><td><span class="n">–</span></td><td><span class="y">✓</span></td></tr><tr><td>Lucky days, nine star ki, a classic haiku every day</td><td><span class="n">–</span></td><td><span class="y">✓</span></td></tr><tr><td>Tear-off mode and archive export, paper weight, flip direction</td><td><span class="n">–</span></td><td><span class="y">✓</span></td></tr><tr><td>Seasonal petals, fireflies, leaves, snow; soft rain sound</td><td><span class="n">–</span></td><td><span class="y">✓</span></td></tr><tr><td>Ads</td><td>Small banner in Month view and Settings, plus a full-screen ad at most once every 4 hours</td><td>None</td></tr></tbody></table></div>
+<p class="note reveal">About ads in Free: a small banner appears only in the Month view and Settings, never over the day sheet. A full-screen ad can appear at most once every 4 hours when you open the app, and not in your first launches. Pro removes all of them. Prices are US prices and may differ in your country; Apple handles all payments.</p>
+</div></section>
+
+<div class="divider asa" aria-hidden="true"></div>
+
+<section class="alt" aria-labelledby="faq-title"><div class="wrap" style="max-width:820px">
+<div class="head reveal"><span class="vert" aria-hidden="true">問答</span><div><p class="eyebrow">Plainly answered</p><h2 id="faq-title">Questions, honestly</h2></div></div>
+<div class="reveal">
+<details><summary>Is it only the Japanese calendar?</summary><p>For now, yes. Washi Days follows the Japanese calendar: holidays, rokuyō, the old lunar date and microseasons. Chinese and Vietnamese lunar calendars are something we are considering, not a promise.</p></details>
+<details><summary>Can I add or edit calendar events?</summary><p>Not yet. Events from your calendar appear on the day’s sheet, but they are read only. To-dos live inside Washi Days and are not synced through iCloud yet.</p></details>
+<details><summary>Do I need an account? Where does my data go?</summary><p>No account. Your to-dos and notes stay on your device. We do not collect personal data. See the <a href="privacy.html">privacy page</a> for exactly what the free version’s ads and crash reports involve.</p></details>
+<details><summary>Which languages does it speak?</summary><p>English, Japanese (日本語) and Vietnamese (Tiếng Việt).</p></details>
+<details><summary>Is there an Android version? An Apple Watch app?</summary><p>Android is planned for later. An Apple Watch app is something we are considering. Today it is iPhone and iPad.</p></details>
+<details><summary>Can I try Pro first?</summary><p>The yearly plan starts with a 3-day free trial. You can cancel any time in your Apple ID settings before it ends.</p></details>
+<details><summary>I bought Pro on another device.</summary><p>Open Settings in the app and tap Restore Purchases. More on the <a href="support.html">support page</a>.</p></details>
+</div></div></section>
+
+<section aria-labelledby="cta-title" style="text-align:center"><div class="wrap reveal">
+<span class="hanko" aria-hidden="true" style="font-size:1.6rem">日</span>
+<h2 id="cta-title" style="margin:.5em 0">Start with today’s sheet</h2>
+<p class="lead" style="margin:0 auto 1.4rem">A new page every morning, and a little more of Japan with it.</p>
+<!-- TODO: replace # app-store with https://apps.apple.com/app/id<APP_ID> -->
+<a class="appstore" href="#app-store" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.300.8 1.100 1.700 2.400 2.900 2.300 1.200 0 1.600-.7 3-.7s1.800.7 3 .7c1.300 0 2.100-1.100 2.800-2.300.9-1.300 1.200-2.500 1.300-2.600-.1 0-2.500-1-2.500-3.800zM14.200 5.800c.6-.8 1.100-1.800.9-2.900-.9 0-2 .6-2.700 1.400-.6.700-1.100 1.800-1 2.800 1 .1 2.100-.5 2.800-1.300z"/></svg><div><span>Download on the</span><strong>App Store</strong></div></a>
+</div></section>
+</main>
+<footer><div class="wrap"><div><div class="big"><span class="hanko" aria-hidden="true">日</span>Washi Days</div>
+<ul><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="mailto:codedesigndev@gmail.com">codedesigndev@gmail.com</a></li></ul></div>
+<small>Made by Tai Pham, an indie developer.<br>© 2026 Tai Pham</small></div></footer>
+<script src="assets/main.js" defer></script>
+</body></html>
